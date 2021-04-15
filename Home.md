@@ -45,3 +45,7 @@ http://forum.arduino.cc/index.php?topic=284035.0
 Projecthub
 
 https://create.arduino.cc/projecthub
+
+Calculando velocidade com integral
+
+http://www2.decom.ufop.br/imobilis/sensores-imu-uma-abordagem-completa-parte-2/
